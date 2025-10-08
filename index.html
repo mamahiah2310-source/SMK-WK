@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMK WIRAKARYA - Pusat Keunggulan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(135deg, #004b9b, #00b4ff);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1s ease-in;
+    }
+
+    header img {
+      width: 150px;
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 25px;
+      text-align: center;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #fff;
+      margin: 10px auto 0;
+      border-radius: 3px;
+    }
+
+    .jurusan-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 15px;
+      padding: 25px;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(5px);
+    }
+
+    .card:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      line-height: 1.5;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://c.termai.cc/i71/pLUkPGk.png" alt="Logo SMK Wirakarya">
+    <h1>SMK WIRAKARYA</h1>
+    <p>Pusat Keunggulan</p>
+  </header>
+
+  <section>
+    <h2>Tentang Sekolah</h2>
+    <p>SMK WIRAKARYA adalah sekolah kejuruan unggulan yang berkomitmen mencetak lulusan berkompeten,
+      berkarakter, dan siap bersaing di dunia kerja serta industri global.</p>
+  </section>
+
+  <section>
+    <h2>Jurusan Wirakarya 1</h2>
+    <div class="jurusan-container">
+      <div class="card">
+        <h3>💻 Teknik Komputer dan Jaringan (TKJ)</h3>
+        <p>Mempelajari instalasi, konfigurasi, dan perawatan jaringan komputer serta teknologi internet.</p>
+      </div>
+      <div class="card">
+        <h3>⚙️ Teknik Mesin</h3>
+        <p>Berfokus pada perancangan, pembuatan, dan perawatan komponen mesin industri maupun otomotif.</p>
+      </div>
+      <div class="card">
+        <h3>🔌 Teknik Listrik</h3>
+        <p>Mempelajari sistem kelistrikan, rangkaian, dan penerapan energi listrik dalam kehidupan modern.</p>
+      </div>
+      <div class="card">
+        <h3>🚗 Teknik Otomotif</h3>
+        <p>Mengajarkan tentang perawatan, perbaikan, dan sistem kendaraan bermotor roda dua dan empat.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Jurusan Wirakarya 2</h2>
+    <div class="jurusan-container">
+      <div class="card">
+        <h3>🗂️ Manajemen Perkantoran & Layanan Bisnis (MPLB)</h3>
+        <p>Menyiapkan siswa dalam bidang administrasi, pengelolaan dokumen, dan pelayanan bisnis profesional.</p>
+      </div>
+      <div class="card">
+        <h3>💊 Farmasi</h3>
+        <p>Mempelajari dasar-dasar ilmu obat, peracikan, serta pelayanan kefarmasian yang aman dan efisien.</p>
+      </div>
+      <div class="card">
+        <h3>💼 Pemasaran</h3>
+        <p>Berfokus pada strategi promosi, penjualan, dan manajemen bisnis untuk dunia usaha modern.</p>
+      </div>
+      <div class="card">
+        <h3>🍳 Kuliner</h3>
+        <p>Mengajarkan keterampilan memasak, penyajian makanan, dan manajemen dapur secara profesional.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 SMK WIRAKARYA - Pusat Keunggulan | <a href="#">Hubungi Kami</a></p>
+  </footer>
+
+</body>
+</html>
